@@ -51,3 +51,4 @@ export interface MedicationEntry extends BaseEntry {
 
 
 export type CalendarEntry = | JournalEntry | SymptomEntry | WorkoutEntry | MedicationEntry;
+export type EntryType = | "journal" | "symptom" | "workout" | "medication";

@@ -104,5 +104,13 @@ export const mockEntries: CalendarEntry[] = [
         exercise: "Running",
         intensity: 5,
         durationMinutes: 25
+    },
+    {
+        id: "13",
+        title: "New journal test entry",
+        date: "2026-12-15",
+        type: "journal",
+        mood: "neutral",
+        notes: "testing css coloring"
     }
 ];
