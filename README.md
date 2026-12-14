@@ -1,16 +1,21 @@
-# React + Vite
+# Wellness Journal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[Try the live demo](https://lookitsandy.github.io/wic-healthcare-project/)
 
-Currently, two official plugins are available:
+Wellness Journal is a personal calendar for recording everyday experiences alongside optional health and fitness notes. Users can add, edit, delete, and filter journal entries, symptoms, workouts, and medications in a monthly view.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Who it’s for and why
 
-## React Compiler
+I built this club project for people who want to keep track of how they feel between healthcare visits. It can be hard to remember when a symptom started or how often it came back. The goal is to make those details easier to recall and give people specific examples to discuss with a healthcare provider.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech stack
 
-## Expanding the ESLint configuration
+The app uses React and TypeScript, with CSS Grid and Flexbox for the responsive layout. Vite builds the app, ESLint checks the code, and GitHub Actions deploys it to GitHub Pages.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Limitations
+
+The demo starts with fictional entries. **Refreshing the page resets all changes.** There are no user accounts or cross-device syncing. Use fictional data only. This prototype doesn’t diagnose conditions or provide medical advice.
+
+## With more time
+
+I’d start by saving entries in the browser with localStorage and adding a way to clear saved data. I’d also improve keyboard navigation, test the calendar with screen readers, and ask users how easily they can find past entries when preparing for an appointment.
