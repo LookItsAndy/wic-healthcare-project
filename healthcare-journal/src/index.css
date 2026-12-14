@@ -109,3 +109,25 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+}
+
+.calendar-grid > div{
+  border: 1px solid gray;
+  padding: 2px;
+}
+
+.days-grid {
+  display: grid;
+  grid-template-columns: repeat(7,1fr)
+}
+
+.days-grid > div {
+  border: 1px solid gray;
+  min-height: 100px;
+  padding: 8px;
+  
+}
