@@ -6,7 +6,7 @@ Wellness Journal is a personal calendar for recording everyday experiences along
 
 ## Who it’s for and why
 
-I built this club project for people who want to keep track of how they feel between healthcare visits. It can be hard to remember when a symptom started or how often it came back. The goal is to make those details easier to recall and give people specific examples to discuss with a healthcare provider.
+We built this club project for people who want to keep track of how they feel between healthcare visits. It can be hard to remember when a symptom started or how often it came back. The goal is to make those details easier to recall and give people specific examples to discuss with a healthcare provider.
 
 ## Tech stack
 
@@ -18,4 +18,4 @@ The demo starts with fictional entries. **Refreshing the page resets all changes
 
 ## With more time
 
-I’d start by saving entries in the browser with localStorage and adding a way to clear saved data. I’d also improve keyboard navigation, test the calendar with screen readers, and ask users how easily they can find past entries when preparing for an appointment.
+We’d start by saving entries in the browser with localStorage and adding a way to clear saved data. We’d also improve keyboard navigation, test the calendar with screen readers, and ask users how easily they can find past entries when preparing for an appointment.
